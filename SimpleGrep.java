@@ -5,7 +5,7 @@ import java.io.IOException;
 public class SimpleGrep {
     public static void main(String[] args) {
         if (args.length != 2) {
-            System.out.println("Usage: search <pattern> <file>");
+            System.out.println("Usage: <pattern> <file>");
             return;
         }
 
